@@ -1,0 +1,8 @@
+# Purpose: Define pnpm workspace package globs and approved build-script packages.
+packages:
+  - "apps/*"
+  - "packages/*"
+onlyBuiltDependencies:
+  - esbuild
+  - "@bundled-es-modules/glob"
+  - style-dictionary

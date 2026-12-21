@@ -1,0 +1,12 @@
+# Purpose: Exclude build artifacts, dependencies, and local env files from git.
+node_modules/
+.next/
+dist/
+.turbo/
+storybook-static/
+playwright-report/
+test-results/
+.env
+.env.local
+.env.*.local
+*.tsbuildinfo

@@ -1,0 +1,50 @@
+/* Purpose: Global stylesheet importing Style Dictionary CSS variables, font stack, and Devanagari line-height rules. */
+@import "@seeboard/tokens/tokens.css";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --sb-font-family-sans: var(--font-inter), var(--font-devanagari), "Noto Sans Devanagari", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  }
+
+  html.dark {
+    color-scheme: dark;
+  }
+
+  body {
+    background-color: var(--sb-color-bg-ground);
+    color: var(--sb-color-text-primary);
+    font-family: var(--sb-font-family-sans);
+  }
+
+  html:lang(hi) body {
+    line-height: 1.6;
+  }
+
+  html:lang(hi) button,
+  html:lang(hi) input,
+  html:lang(hi) select,
+  html:lang(hi) th,
+  html:lang(hi) td {
+    line-height: 1.5;
+  }
+}
+
+html.theme-switching *,
+html.theme-switching *::before,
+html.theme-switching *::after {
+  transition: none !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

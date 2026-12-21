@@ -1,0 +1,57 @@
+{
+  "$metadata": {
+    "source": "Figma Variables (Dark Mode)",
+    "purpose": "Dark mode semantic token overrides (activated in Slice 8)"
+  },
+  "color": {
+    "bg": {
+      "ground": { "$type": "color", "$value": "#0D1117" },
+      "surface": { "$type": "color", "$value": "#161B22" },
+      "subtle": { "$type": "color", "$value": "#21262D" },
+      "glass": { "$type": "color", "$value": "rgba(22, 27, 34, 0.5)" },
+      "glassStrong": { "$type": "color", "$value": "rgba(22, 27, 34, 0.78)" }
+    },
+    "text": {
+      "primary": { "$type": "color", "$value": "#F0F6FC" },
+      "secondary": { "$type": "color", "$value": "#9BA5B4" },
+      "inverse": { "$type": "color", "$value": "#FFFFFF" }
+    },
+    "border": {
+      "default": { "$type": "color", "$value": "#30363D" },
+      "strong": { "$type": "color", "$value": "#6E7681" },
+      "glass": { "$type": "color", "$value": "rgba(48, 54, 61, 0.55)" },
+      "grid": { "$type": "color", "$value": "rgba(48, 54, 61, 0.42)" }
+    },
+    "accent": {
+      "primary": { "$type": "color", "$value": "#3B4FD8" },
+      "hover": { "$type": "color", "$value": "#4F63E7" },
+      "active": { "$type": "color", "$value": "#2F40B8" },
+      "subtle": { "$type": "color", "$value": "#1D2445" },
+      "text": { "$type": "color", "$value": "#8B9CF4" }
+    },
+    "status": {
+      "success": {
+        "fg": { "$type": "color", "$value": "#6EE7B7" },
+        "bg": { "$type": "color", "$value": "#132D21" }
+      },
+      "warning": {
+        "fg": { "$type": "color", "$value": "#FCD34D" },
+        "bg": { "$type": "color", "$value": "#33270E" }
+      },
+      "danger": {
+        "fg": { "$type": "color", "$value": "#FCA5A5" },
+        "bg": { "$type": "color", "$value": "#3B181A" },
+        "solid": { "$type": "color", "$value": "#B91C1C" },
+        "hover": { "$type": "color", "$value": "#991B1B" },
+        "active": { "$type": "color", "$value": "#7F1D1D" }
+      },
+      "info": {
+        "fg": { "$type": "color", "$value": "#93C5FD" },
+        "bg": { "$type": "color", "$value": "#172546" }
+      }
+    },
+    "focus": {
+      "ring": { "$type": "color", "$value": "#8B9CF4" }
+    }
+  }
+}

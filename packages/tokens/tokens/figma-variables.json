@@ -1,0 +1,84 @@
+{
+  "$metadata": {
+    "source": "Figma Variables (Light Mode)",
+    "purpose": "Source design tokens for SEEBOARD"
+  },
+  "color": {
+    "bg": {
+      "ground": { "$type": "color", "$value": "#F5F6F8" },
+      "surface": { "$type": "color", "$value": "#FFFFFF" },
+      "subtle": { "$type": "color", "$value": "#ECEEF2" },
+      "glass": { "$type": "color", "$value": "rgba(255, 255, 255, 0.48)" },
+      "glassStrong": { "$type": "color", "$value": "rgba(255, 255, 255, 0.78)" }
+    },
+    "text": {
+      "primary": { "$type": "color", "$value": "#12161C" },
+      "secondary": { "$type": "color", "$value": "#525B68" },
+      "inverse": { "$type": "color", "$value": "#FFFFFF" }
+    },
+    "border": {
+      "default": { "$type": "color", "$value": "#DCE0E7" },
+      "strong": { "$type": "color", "$value": "#94A0B3" },
+      "glass": { "$type": "color", "$value": "rgba(220, 224, 231, 0.55)" },
+      "grid": { "$type": "color", "$value": "rgba(220, 224, 231, 0.42)" }
+    },
+    "accent": {
+      "primary": { "$type": "color", "$value": "#3B4FD8" },
+      "hover": { "$type": "color", "$value": "#2F40B8" },
+      "active": { "$type": "color", "$value": "#263499" },
+      "subtle": { "$type": "color", "$value": "#EEF1FD" },
+      "text": { "$type": "color", "$value": "#3B4FD8" }
+    },
+    "status": {
+      "success": {
+        "fg": { "$type": "color", "$value": "#166534" },
+        "bg": { "$type": "color", "$value": "#DCFCE7" }
+      },
+      "warning": {
+        "fg": { "$type": "color", "$value": "#92400E" },
+        "bg": { "$type": "color", "$value": "#FEF3C7" }
+      },
+      "danger": {
+        "fg": { "$type": "color", "$value": "#991B1B" },
+        "bg": { "$type": "color", "$value": "#FEE2E2" },
+        "solid": { "$type": "color", "$value": "#B91C1C" },
+        "hover": { "$type": "color", "$value": "#991B1B" },
+        "active": { "$type": "color", "$value": "#7F1D1D" }
+      },
+      "info": {
+        "fg": { "$type": "color", "$value": "#1E40AF" },
+        "bg": { "$type": "color", "$value": "#DBEAFE" }
+      }
+    },
+    "focus": {
+      "ring": { "$type": "color", "$value": "#3B4FD8" }
+    }
+  },
+  "font": {
+    "family": {
+      "sans": {
+        "$type": "fontFamily",
+        "$value": "\"Inter\", ui-sans-serif, system-ui, -apple-system, sans-serif"
+      },
+      "wordmark": {
+        "$type": "fontFamily",
+        "$value": "var(--font-wordmark), \"Irish Grover\", Georgia, serif"
+      }
+    }
+  },
+  "radius": {
+    "control": { "$type": "dimension", "$value": "8px" },
+    "card": { "$type": "dimension", "$value": "14px" },
+    "pill": { "$type": "dimension", "$value": "9999px" }
+  },
+  "size": {
+    "touchTarget": { "$type": "dimension", "$value": "44px" }
+  },
+  "spacing": {
+    "1": { "$type": "dimension", "$value": "4px" },
+    "2": { "$type": "dimension", "$value": "8px" },
+    "3": { "$type": "dimension", "$value": "12px" },
+    "4": { "$type": "dimension", "$value": "16px" },
+    "6": { "$type": "dimension", "$value": "24px" }
+  }
+}

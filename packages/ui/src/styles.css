@@ -1,0 +1,6 @@
+/* Purpose: Base token and Tailwind stylesheet entry for @seeboard/ui Storybook preview. */
+@import "@seeboard/tokens/tokens.css";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
