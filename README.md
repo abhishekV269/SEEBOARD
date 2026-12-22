@@ -1,7 +1,7 @@
 <!-- Purpose: Root documentation for SEEBOARD architecture, local setup, accessibility proof, and deployment. -->
 # SEEBOARD
 
-Multi-tenant B2B customer-support analytics dashboard (a mini Zendesk analytics layer). Companies (`tenants`) authenticate with role-based permissions (`Admin`, `Manager`, `Viewer`) to monitor ticket volume, response times, SLA compliance, and agent performance.
+Multi-tenant B2B customer-support analytics dashboard. Companies (`tenants`) authenticate with role-based permissions (`Admin`, `Manager`, `Viewer`) to monitor ticket volume, response times, SLA compliance, and agent performance.
 
 ## Architecture & Decision Records
 - System Architecture: [docs/ARCHITECTURE.md](./docs/ARCHITECTURE.md)
